@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple PPT"
+  short_description: "Apple 스타일 다크 프레젠테이션 제작"
+  default_prompt: "Use $apple-ppt to create a 16:9 presentation in the Apple inspired dark style."
