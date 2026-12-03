@@ -1,0 +1,4 @@
+interface:
+  display_name: "Toss PPT"
+  short_description: "Toss 스타일 프레젠테이션 제작"
+  default_prompt: "Use $toss-ppt to create 16:9 slides in the Toss design style."
