@@ -5,6 +5,7 @@ Reusable, focused skills for creating presentation decks. Each design or product
 ## Available skills
 
 - [Toss PPT](skills/toss-ppt/SKILL.md) — 16:9 slides using the Toss inspired visual system.
+- [Apple PPT](skills/apple-ppt/SKILL.md) — 16:9 black slides with rounded dark cards, white hierarchy, and blue accent.
 
 ## Adding a skill
 
